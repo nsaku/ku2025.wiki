@@ -2,10 +2,10 @@
 
 [講義資料（PDF, 3.5 MB）](https://github.com/nsaku/ku2025/raw/main/250908_lecture.pdf)<br/>
 
-[デモデータ（PWつき）](https://github.com/nsaku/ku2025/raw/main/250908_sampledata.zip)<br/>
+[デモデータ（ZIP, 26 KB, PWつき）](https://github.com/nsaku/ku2025/raw/main/250908_sampledata.zip)<br/>
 * Excel元データと、MetaboAnalyst入力用CSVファイル<br/>
 
-[補足資料](https://github.com/nsaku/ku2025/raw/main/250908_hosoku.zip)<br/>
+[補足資料（ZIP, 2.6 MB）](https://github.com/nsaku/ku2025/raw/main/250908_hosoku.zip)<br/>
 * MetaboAnalystの使い方 (PDF)
 * Excel関数の使い方基礎 （PDF）
 * ANOVAとカイ二乗検定計算用エクセル（Excel）
